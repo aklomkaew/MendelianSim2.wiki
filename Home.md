@@ -22,4 +22,4 @@ You are to write a simulation program to demonstrate the processes of inheritanc
 4. The creation of instances of organisms shall be encapsulated in an Organism Factory class, which is a simple factory. The Organism Factory shall use the Chromosome Factory to create chromosomes for organisms. The organism factory shall contain a function which returns an instance of an organism with fully defined genotype. 
 5. All of the factory classes shall be created following the Singleton Design Pattern.
 
-Preliminary Class Diagram, Class Outline, and Functionality Outline are included in Documentation folder.
+**Preliminary Class Diagram, Class Outline, and Functionality Outline are included in Documentation folder.**
